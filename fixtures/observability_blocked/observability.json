@@ -1,0 +1,7 @@
+{
+  "artifact_id": "public-artifact-observability-demo",
+  "telemetry_coverage": 0.58,
+  "unresolved_blocker_count": 2,
+  "risk_level": "high",
+  "last_signal_at": "2026-05-11"
+}

@@ -1,0 +1,8 @@
+{
+  "artifact_id": "public-artifact-routing-demo",
+  "sample_size": 24,
+  "refusal_rate": 0.04,
+  "duplicate_refusal_rate": 0.02,
+  "calibration_pass": true,
+  "last_observed_at": "2026-05-05"
+}

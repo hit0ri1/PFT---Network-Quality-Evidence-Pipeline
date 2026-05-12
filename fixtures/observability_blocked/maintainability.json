@@ -1,0 +1,7 @@
+{
+  "artifact_id": "public-artifact-observability-demo",
+  "maintainability_index": 0.79,
+  "public_docs_present": true,
+  "reproducible_fixture_count": 2,
+  "stale_days": 9
+}

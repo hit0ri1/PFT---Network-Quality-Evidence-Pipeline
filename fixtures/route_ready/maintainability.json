@@ -1,0 +1,7 @@
+{
+  "artifact_id": "public-artifact-routing-demo",
+  "maintainability_index": 0.86,
+  "public_docs_present": true,
+  "reproducible_fixture_count": 2,
+  "stale_days": 7
+}

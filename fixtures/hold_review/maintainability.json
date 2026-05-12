@@ -1,0 +1,7 @@
+{
+  "artifact_id": "public-artifact-review-demo",
+  "maintainability_index": 0.64,
+  "public_docs_present": true,
+  "reproducible_fixture_count": 1,
+  "stale_days": 13
+}

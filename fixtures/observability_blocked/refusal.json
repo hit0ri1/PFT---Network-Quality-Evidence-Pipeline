@@ -1,0 +1,8 @@
+{
+  "artifact_id": "public-artifact-observability-demo",
+  "sample_size": 21,
+  "refusal_rate": 0.05,
+  "duplicate_refusal_rate": 0.03,
+  "calibration_pass": true,
+  "last_observed_at": "2026-05-03"
+}

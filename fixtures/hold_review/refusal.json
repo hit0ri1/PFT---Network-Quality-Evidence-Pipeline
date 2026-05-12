@@ -1,0 +1,8 @@
+{
+  "artifact_id": "public-artifact-review-demo",
+  "sample_size": 18,
+  "refusal_rate": 0.22,
+  "duplicate_refusal_rate": 0.08,
+  "calibration_pass": false,
+  "last_observed_at": "2026-05-01"
+}
